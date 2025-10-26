@@ -1,0 +1,8 @@
+.gitattributes text
+LICENSE text
+*.md text
+*.yaml text
+*.txt text
+*.py text
+*.dict.yaml diff=yamldict
+/resources/** -text
